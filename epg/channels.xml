@@ -9,19 +9,20 @@
 # ║                  📺 EPG - NACIONAIS 📺                  ║
 # ╚══════════════════════════════════════════════════════════╝
 -->
-  <!-- MEO -->
-  <channel site="meo.pt" site_id="1E1UNEW" lang="pt" xmltv_id="1Plus1UnitedNews.ua@SD">1+1 United News</channel>
+   <!-- MEO -->
   <channel site="meo.pt" site_id="1E1INT" lang="pt" xmltv_id="1Plus1International.ua@SD">1+1 International</channel>
+  <channel site="meo.pt" site_id="1E1UNEW" lang="pt" xmltv_id="1Plus1UnitedNews.ua@SD">1+1 United News</channel>
   <channel site="meo.pt" site_id="3SAT" lang="pt" xmltv_id="3sat.de@SD">3SAT</channel>
   <channel site="meo.pt" site_id="ALMALUS" lang="pt" xmltv_id="AlmaLusa.pt@SD">Alma Lusa</channel>
   <channel site="meo.pt" site_id="BFMB" lang="pt" xmltv_id="BFMBusiness.fr@SD">BFM Business</channel>
   <channel site="meo.pt" site_id="BFM" lang="pt" xmltv_id="BFMTV.fr@SD">BFM TV</channel>
   <channel site="meo.pt" site_id="BNT4" lang="pt" xmltv_id="BNT4.bg@SD">BNT 4</channel>
   <channel site="meo.pt" site_id="BOMSOM" lang="pt" xmltv_id="BomSomTV.pt@SD">BomSom TV</channel>
+  <channel site="meo.pt" site_id="UME" lang="pt" xmltv_id="CanalUmEuropa.pt@SD">UM Europa</channel>
   <channel site="meo.pt" site_id="CGTNHD" lang="pt" xmltv_id="CGTN.cn@SD">CGTN</channel>
   <channel site="meo.pt" site_id="CGTNDHD" lang="pt" xmltv_id="CGTNDocumentary.cn@SD">CGTN Documentary</channel>
-  <channel site="meo.pt" site_id="UME" lang="pt" xmltv_id="CanalUmEuropa.pt@SD">UM Europa</channel>
   <channel site="meo.pt" site_id="1RUSS" lang="pt" xmltv_id="ChannelOne.ru@SD">Channel 1 Russia</channel>
+  <channel site="meo.pt" site_id="CNNPT" lang="pt" xmltv_id="CNNPortugal.pt@SD">CNN Portugal</channel>
   <channel site="meo.pt" site_id="CONECTV" lang="pt" xmltv_id="ConecTVAlgarve.pt@SD">Conectv</channel>
   <channel site="meo.pt" site_id="ARD" lang="pt" xmltv_id="DasErste.de@SD">ARD</channel>
   <channel site="meo.pt" site_id="DUCKTV" lang="pt" xmltv_id="DuckTV.tv@SD">Duck TV</channel>
@@ -52,10 +53,13 @@
   <channel site="meo.pt" site_id="LOUD" lang="pt" xmltv_id="StingrayLoud.ca@SD">Stingray Loud</channel>
   <channel site="meo.pt" site_id="RETRO" lang="pt" xmltv_id="StingrayRetro.ca@SD">Stingray Retro</channel>
   <channel site="meo.pt" site_id="TAGES24" lang="pt" xmltv_id="tagesschau24.de@SD">Tagesschau24</channel>
-  <channel site="meo.pt" site_id="MAANAIM" lang="pt" xmltv_id="TVMaanaim.br@SD">TV Maanaim</channel>
-  <channel site="meo.pt" site_id="TVA" lang="pt" xmltv_id="TVA.cv@SD">Televisão África</channel>
   <channel site="meo.pt" site_id="TRAXP" lang="pt" xmltv_id="Travelxp.in@SD">Travelxp</channel>
   <channel site="meo.pt" site_id="TRTWHD" lang="en" xmltv_id="TRTWorld.tr@SD">TRT World</channel>
+  <channel site="meo.pt" site_id="TVA" lang="pt" xmltv_id="TVA.cv@SD">Televisão África</channel>
+  <channel site="meo.pt" site_id="TVI" lang="pt" xmltv_id="TVI.pt@SD">TVI</channel>
+  <channel site="meo.pt" site_id="TVIR" lang="pt" xmltv_id="TVIReality.pt@SD">TVI Reality</channel>
+  <channel site="meo.pt" site_id="MAANAIM" lang="pt" xmltv_id="TVMaanaim.br@SD">TV Maanaim</channel>
+  <channel site="meo.pt" site_id="VMAISTVI" lang="pt" xmltv_id="VPlusTVI.pt@SD">V+ TVI</channel>
   <channel site="meo.pt" site_id="ZDF" lang="pt" xmltv_id="ZDF.de@SD">ZDF</channel>
   <channel site="meo.pt" site_id="ZDFNEO" lang="pt" xmltv_id="ZDFneo.de@SD">ZDFNEO</channel>
   <channel site="meo.pt" site_id="ZEECIN" lang="pt" xmltv_id="ZeeCinema.in@SD">Zee Cinema</channel>
