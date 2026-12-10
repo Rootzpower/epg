@@ -223,15 +223,6 @@
   <channel site="sporttv.pt" site_id="7577" lang="pt" logo="https://www.sporttv.pt/cms_media/default/0001/13/99242f707846ecc2d8222f3f3b03bfe3b17a169f.svg" xmltv_id="SportTV6.pt@SD">SPORT.TV6</channel>
   <channel site="sporttv.pt" site_id="7600" lang="pt" logo="https://www.sporttv.pt/cms_media/default/0001/13/88c0c128f1a26b73c1452ff66e19e88f2db549c6.svg" xmltv_id="SportTV7.pt@SD">SPORT.TV7</channel>
   <channel site="sporttv.pt" site_id="7133" lang="pt" logo="https://www.sporttv.pt/cms_media/default/0001/13/5031847ef791d8fb3ebfaddd4e5e62c7e35ed180.svg" xmltv_id="SportTVPlus.pt@SD">SPORT.TV+</channel>
-  
-  <!-- TVI -->
-  <channel site="tvi.iol.pt" site_id="cnn" lang="pt" xmltv_id="CNNPortugal.pt@SD">CNN Portugal</channel>
-  <channel site="tvi.iol.pt" site_id="tvi" lang="pt" xmltv_id="TVI.pt@SD">TVI</channel>
-  <channel site="tvi.iol.pt" site_id="tviafrica" lang="pt" xmltv_id="TVIAfrica.pt@SD">TVI África</channel>
-  <channel site="tvi.iol.pt" site_id="tvificcao" lang="pt" xmltv_id="TVIFiccao.pt@SD">TVI Ficção</channel>
-  <channel site="tvi.iol.pt" site_id="tviinternacional" lang="pt" xmltv_id="TVIInternacional.pt@SD">TVI Internacional</channel>
-  <channel site="tvi.iol.pt" site_id="tvireality" lang="pt" xmltv_id="TVIReality.pt@SD">TVI Reality</channel>
-  <channel site="tvi.iol.pt" site_id="vmais" lang="pt" xmltv_id="VPlusTVI.pt@SD">V+ TVI</channel>
 
   <!-- VODAFONE -->
   <channel site="vodafone.pt" site_id="3019" lang="pt" xmltv_id="ArirangTV.kr@SD">Arirang</channel>

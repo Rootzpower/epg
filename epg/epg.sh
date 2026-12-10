@@ -27,9 +27,6 @@ npm run grab --- --sites=opto.sic.pt --output=../epg/epg-sic-pt.xml --days=3 --m
 # SPORTTV - https://www.sporttv.pt/guia
 npm run grab --- --sites=sporttv.pt --output=../epg/epg-sporttv-pt.xml --days=3 --maxConnections=20
 
-# TVI - https://tvi.iol.pt/guiatv
-npm run grab --- --sites=tvi.iol.pt --output=../epg/epg-tvi-pt.xml --days=3 --maxConnections=20
-
 # VODAFONE - https://www.vodafone.pt/
 npm run grab --- --sites=vodafone.pt --output=../epg/epg-vodafone-pt.xml --days=3 --maxConnections=20
 
