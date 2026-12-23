@@ -21,9 +21,6 @@ npm run grab --- --sites=nostv.pt --output=../epg/epg-nos-pt.xml --days=3 --maxC
 # RTP - https://www.rtp.pt/tv/
 npm run grab --- --sites=rtp.pt --output=../epg/epg-rtp-pt.xml --days=3 --maxConnections=20
 
-# SIC - https://opto.sic.pt/guia-tv
-npm run grab --- --sites=opto.sic.pt --output=../epg/epg-sic-pt.xml --days=3 --maxConnections=20
-
 # SPORTTV - https://www.sporttv.pt/guia
 npm run grab --- --sites=sporttv.pt --output=../epg/epg-sporttv-pt.xml --days=3 --maxConnections=20
 
@@ -45,9 +42,6 @@ npm run grab --- --sites=raiplay.it --output=../epg/epg-raiplay.it.xml --days=3 
 
 # VIVO PLAY - https://www.vivoplay.com.br/tv-guide/epg
 npm run grab --- --sites=vivoplay.com.br --output=../epg/epg-vivoplay-br.xml --days=3 --maxConnections=20
-
-# WHALE TV+ - https://watch.whaletvplus.com/
-npm run grab --- --sites=watch.whaletvplus.com --output=../epg/epg-watch-whaletvplus-com.xml --days=3 --maxConnections=20
 
 #-------------------------------------------------------------
 

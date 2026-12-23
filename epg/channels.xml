@@ -101,7 +101,6 @@
   <channel site="nostv.pt" site_id="316" lang="en" xmltv_id="CCTV4Europe.cn@SD">CCTV 4</channel>
   <channel site="nostv.pt" site_id="52" lang="en" xmltv_id="CNBCEurope.uk@SD">CNBC</channel>
   <channel site="nostv.pt" site_id="26" lang="en" xmltv_id="CNNInternational.us@MENA">CNN</channel>
-  <channel site="nostv.pt" site_id="721" lang="pt" xmltv_id="ContaLa.pt@HD">Conta Lá</channel>
   <channel site="nostv.pt" site_id="121" lang="pt" xmltv_id="CubavisionInternacional.cu@SD">Cubavisión Internacional</channel>
   <channel site="nostv.pt" site_id="718" lang="pt" xmltv_id="DaystarTV.us@SD">Daystar</channel>
   <channel site="nostv.pt" site_id="717" lang="pt" xmltv_id="DaystarTVEspanol.us@SD">Daystar Español</channel>
@@ -209,10 +208,6 @@
   <channel site="rtp.pt" site_id="lis#9" lang="pt" xmltv_id="RTPMemoria.pt@SD">RTP Memória</channel>
   <channel site="rtp.pt" site_id="lis#5" lang="pt" xmltv_id="RTPMundo.pt@SD">RTP Mundo</channel>
   <channel site="rtp.pt" site_id="lis#7" lang="pt" xmltv_id="RTPNoticias.pt@HD">RTP Noticias</channel>
-
-  <!-- SIC -->
-  <channel site="opto.sic.pt" site_id="549519c3-31fa-42de-a621-15e981082fd9" lang="pt" xmltv_id="SICAltaDefinicao.pt@SD">SIC Alta Definição</channel>
-  <channel site="opto.sic.pt" site_id="d47400e0-19d9-4f71-94f4-2b4cfdc1a2ca" lang="pt" xmltv_id="SICReplay.pt@SD">SIC Replay</channel>
   
   <!-- SPORTTV -->
   <channel site="sporttv.pt" site_id="727" lang="pt" logo="https://www.sporttv.pt/cms_media/default/0001/13/7b1d37ebaabd616607f87e73b6b28461c4dc28a0.svg" xmltv_id="SportTV1.pt@SD">SPORT.TV1</channel>
@@ -272,8 +267,5 @@
   <channel site="vivoplay.com.br" site_id="lch217" lang="pt" xmltv_id="SporTV2.br">SporTV 2</channel>
   <channel site="vivoplay.com.br" site_id="lch1210" lang="pt" xmltv_id="SporTV3.br">SporTV 3</channel>
   <channel site="vivoplay.com.br" site_id="lch1252" lang="pt" xmltv_id="TLC.br">TLC BRASIL</channel>
-
-  <!-- WHALE TV+ -->
-  <channel site="watch.whaletvplus.com" site_id="999420644834214634" lang="pt" xmltv_id="FIFAPlus.uk@Portuguese">FIFA+ (PT)</channel>
   
 </channels>
